@@ -1,5 +1,7 @@
 # Churn Explainability Lab
 
+[![Python CI](https://github.com/BRAHMAREDDY-MADDIREDDY/churn-explainability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/BRAHMAREDDY-MADDIREDDY/churn-explainability-lab/actions/workflows/ci.yml)
+
 A reproducible, AI-assisted **telecom churn analytics** learning prototype. It compares a training-prior baseline with logistic regression on 2,400 fully fictional customer snapshots and demonstrates both global model sensitivity and exact individual feature contributions.
 
 **Provenance:** This educational project was implemented with AI assistance for Brahma Reddy Maddireddy's portfolio and practice. No real telecom customers, operator datasets, or identifying information are used. It is not affiliated with any telecom operator, not a production model, and does not establish real-world performance or causal effects.
@@ -15,7 +17,7 @@ python churn.py --output output.json
 python -m unittest discover -s tests -v
 ```
 
-The generator accepts `--seed` and `--per-cohort`; the default is seed 42, 300 independent fictional records per cohort. The program fails explicitly when either split lacks a class. A non-default, very small sample may trigger that validation. The CI definition runs the same tests and CLI on Python 3.11/3.12; remote status must be established after publishing.
+The generator accepts `--seed` and `--per-cohort`; the default is seed 42, 300 independent fictional records per cohort. The program fails explicitly when either split lacks a class. A non-default, very small sample may trigger that validation. The first GitHub Actions run passed the tests and CLI on Python 3.11/3.12: [run 51371140447](https://github.com/BRAHMAREDDY-MADDIREDDY/churn-explainability-lab/actions/runs/51371140447).
 
 ## Design
 
