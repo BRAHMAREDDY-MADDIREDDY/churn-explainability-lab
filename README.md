@@ -2,7 +2,7 @@
 
 [![Python CI](https://github.com/BRAHMAREDDY-MADDIREDDY/churn-explainability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/BRAHMAREDDY-MADDIREDDY/churn-explainability-lab/actions/workflows/ci.yml)
 
-A reproducible, AI-assisted **telecom churn analytics** learning prototype. It compares a training-prior baseline with logistic regression on 2,400 fully fictional customer snapshots and demonstrates both global model sensitivity and exact individual feature contributions.
+A reproducible **telecom churn analytics** learning prototype. It compares a training-prior baseline with logistic regression on 2,400 fully fictional customer snapshots and demonstrates both global model sensitivity and exact individual feature contributions.
 
 **Provenance:** This educational project was implemented with AI assistance for Brahma Reddy Maddireddy's portfolio and practice. No real telecom customers, operator datasets, or identifying information are used. It is not affiliated with any telecom operator, not a production model, and does not establish real-world performance or causal effects.
 
